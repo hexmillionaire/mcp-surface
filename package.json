@@ -1,6 +1,6 @@
 {
   "name": "@hexmillionaire/mcp-surface",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Offline MCP tools/list linter and breaking-change checker: directional input/output JSON Schema compatibility for CI, zero runtime dependencies.",
   "type": "module",
   "bin": {
