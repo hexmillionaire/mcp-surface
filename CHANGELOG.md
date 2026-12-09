@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add a Dependabot configuration so the pinned GitHub Actions and the npm lockfile receive update PRs.
+
 ## 0.1.2 — 2026-12-09
 
 - On a Node.js older than 24.8.0 the CLI now stops with a short message naming the required and the running version and how to update, instead of a syntax or import error. The entry file `bin/mcp-surface.mjs` is a small guard that loads `bin/mcp-surface-cli.mjs` after the check.
